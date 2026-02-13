@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-10T09:23:27 IST" name="Default Suite" finished-at="2026-02-10T09:25:50 IST" duration-ms="142364">
+    <groups>
+    </groups>
+    <test started-at="2026-02-10T09:23:27 IST" name="IshaHomesMiniProject" finished-at="2026-02-10T09:25:50 IST" duration-ms="142364">
+      <class name="tests.TC_CP_01_VerifyCompletedProjectsPageLoads_Test">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC_CP_01_VerifyCompletedProjectsPageLoads_Test@16d04d3d]" started-at="2026-02-10T09:23:27 IST" name="setUp" finished-at="2026-02-10T09:23:37 IST" duration-ms="9683" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC_CP_01_VerifyCompletedProjectsPageLoads()[pri:0, instance:tests.TC_CP_01_VerifyCompletedProjectsPageLoads_Test@16d04d3d]" started-at="2026-02-10T09:23:37 IST" name="TC_CP_01_VerifyCompletedProjectsPageLoads" finished-at="2026-02-10T09:23:48 IST" duration-ms="11045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_CP_01_VerifyCompletedProjectsPageLoads -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TC_CP_01_VerifyCompletedProjectsPageLoads_Test@16d04d3d]" started-at="2026-02-10T09:23:48 IST" name="tearDown" finished-at="2026-02-10T09:23:51 IST" duration-ms="2496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TC_CP_01_VerifyCompletedProjectsPageLoads_Test -->
+      <class name="tests.TC_CU_02_VerifyEmailIsPresentAndValid_Test">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC_CU_02_VerifyEmailIsPresentAndValid_Test@6a6cb05c]" started-at="2026-02-10T09:25:02 IST" name="setUp" finished-at="2026-02-10T09:25:05 IST" duration-ms="2588" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC_CU_02_VerifyEmailIsPresentAndValid()[pri:0, instance:tests.TC_CU_02_VerifyEmailIsPresentAndValid_Test@6a6cb05c]" started-at="2026-02-10T09:25:05 IST" name="TC_CU_02_VerifyEmailIsPresentAndValid" finished-at="2026-02-10T09:25:23 IST" duration-ms="17780" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_CU_02_VerifyEmailIsPresentAndValid -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TC_CU_02_VerifyEmailIsPresentAndValid_Test@6a6cb05c]" started-at="2026-02-10T09:25:23 IST" name="tearDown" finished-at="2026-02-10T09:25:26 IST" duration-ms="3857" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TC_CU_02_VerifyEmailIsPresentAndValid_Test -->
+      <class name="tests.TC_CP_02_VerifyCompletedProjectsListNotEmpty_Test">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC_CP_02_VerifyCompletedProjectsListNotEmpty_Test@7b98f307]" started-at="2026-02-10T09:23:51 IST" name="setUp" finished-at="2026-02-10T09:23:53 IST" duration-ms="2464" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC_CP_02_VerifyCompletedProjectsListNotEmpty()[pri:0, instance:tests.TC_CP_02_VerifyCompletedProjectsListNotEmpty_Test@7b98f307]" started-at="2026-02-10T09:23:53 IST" name="TC_CP_02_VerifyCompletedProjectsListNotEmpty" finished-at="2026-02-10T09:24:04 IST" duration-ms="10836" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_CP_02_VerifyCompletedProjectsListNotEmpty -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TC_CP_02_VerifyCompletedProjectsListNotEmpty_Test@7b98f307]" started-at="2026-02-10T09:24:04 IST" name="tearDown" finished-at="2026-02-10T09:24:06 IST" duration-ms="2004" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TC_CP_02_VerifyCompletedProjectsListNotEmpty_Test -->
+      <class name="tests.TC_CP_04_VerifyEnquireNowNavigatesToContactUs_Test">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC_CP_04_VerifyEnquireNowNavigatesToContactUs_Test@28701274]" started-at="2026-02-10T09:24:21 IST" name="setUp" finished-at="2026-02-10T09:24:23 IST" duration-ms="2377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC_CP_04_VerifyEnquireNowNavigatesToContactUs()[pri:0, instance:tests.TC_CP_04_VerifyEnquireNowNavigatesToContactUs_Test@28701274]" started-at="2026-02-10T09:24:23 IST" name="TC_CP_04_VerifyEnquireNowNavigatesToContactUs" finished-at="2026-02-10T09:24:38 IST" duration-ms="14742" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_CP_04_VerifyEnquireNowNavigatesToContactUs -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TC_CP_04_VerifyEnquireNowNavigatesToContactUs_Test@28701274]" started-at="2026-02-10T09:24:38 IST" name="tearDown" finished-at="2026-02-10T09:24:41 IST" duration-ms="2712" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TC_CP_04_VerifyEnquireNowNavigatesToContactUs_Test -->
+      <class name="tests.TC_CP_03_VerifyProjectNamesAreDisplayed_Test">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC_CP_03_VerifyProjectNamesAreDisplayed_Test@5fe94a96]" started-at="2026-02-10T09:24:06 IST" name="setUp" finished-at="2026-02-10T09:24:08 IST" duration-ms="2544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC_CP_03_VerifyProjectNamesAreDisplayed()[pri:0, instance:tests.TC_CP_03_VerifyProjectNamesAreDisplayed_Test@5fe94a96]" started-at="2026-02-10T09:24:08 IST" name="TC_CP_03_VerifyProjectNamesAreDisplayed" finished-at="2026-02-10T09:24:18 IST" duration-ms="10044" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_CP_03_VerifyProjectNamesAreDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TC_CP_03_VerifyProjectNamesAreDisplayed_Test@5fe94a96]" started-at="2026-02-10T09:24:18 IST" name="tearDown" finished-at="2026-02-10T09:24:21 IST" duration-ms="2335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TC_CP_03_VerifyProjectNamesAreDisplayed_Test -->
+      <class name="tests.TC_GEN_01_VerifyScreenshotCaptured_Test">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC_GEN_01_VerifyScreenshotCaptured_Test@1573f9fc]" started-at="2026-02-10T09:25:26 IST" name="setUp" finished-at="2026-02-10T09:25:30 IST" duration-ms="3438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC_GEN_01_VerifyScreenshotCaptured()[pri:0, instance:tests.TC_GEN_01_VerifyScreenshotCaptured_Test@1573f9fc]" started-at="2026-02-10T09:25:30 IST" name="TC_GEN_01_VerifyScreenshotCaptured" finished-at="2026-02-10T09:25:47 IST" duration-ms="17071" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_GEN_01_VerifyScreenshotCaptured -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TC_GEN_01_VerifyScreenshotCaptured_Test@1573f9fc]" started-at="2026-02-10T09:25:47 IST" name="tearDown" finished-at="2026-02-10T09:25:50 IST" duration-ms="2709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TC_GEN_01_VerifyScreenshotCaptured_Test -->
+      <class name="tests.TC_CU_01_VerifyContactInfoIsDisplayed_Test">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC_CU_01_VerifyContactInfoIsDisplayed_Test@6c6cb480]" started-at="2026-02-10T09:24:41 IST" name="setUp" finished-at="2026-02-10T09:24:43 IST" duration-ms="2643" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC_CU_01_VerifyContactInfoIsDisplayed()[pri:0, instance:tests.TC_CU_01_VerifyContactInfoIsDisplayed_Test@6c6cb480]" started-at="2026-02-10T09:24:43 IST" name="TC_CU_01_VerifyContactInfoIsDisplayed" finished-at="2026-02-10T09:24:58 IST" duration-ms="14833" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_CU_01_VerifyContactInfoIsDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TC_CU_01_VerifyContactInfoIsDisplayed_Test@6c6cb480]" started-at="2026-02-10T09:24:58 IST" name="tearDown" finished-at="2026-02-10T09:25:02 IST" duration-ms="4116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TC_CU_01_VerifyContactInfoIsDisplayed_Test -->
+    </test> <!-- IshaHomesMiniProject -->
+  </suite> <!-- Default Suite -->
+</testng-results>
